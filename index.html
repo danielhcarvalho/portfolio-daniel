@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Daniel Carvalho, desenvolvedor</title>
-<meta name="claude:search" content="Portfólio de Daniel Carvalho, desenvolvedor fullstack de Belo Horizonte. Mostra o Patamar, um CRM com demonstração que abre na página, um app de treino e dieta, a landing page da Autheminis Studio, uma conversa simulada com assistente de IA de clínica, um jogo da velha contra a IA e projetos no GitHub, com contato por WhatsApp e Instagram. Visual editorial suíço em preto, cinza e vermelho, com nome gigante e foto. Portfolio, dev, CV, freelancer.">
+<meta name="claude:search" content="Portfólio de Daniel Carvalho, desenvolvedor fullstack de Belo Horizonte. Mostra o Patamar, um CRM com demonstração que abre na página, um app de treino e dieta também com demonstração, a landing page da Autheminis Studio, uma conversa simulada com assistente de IA de clínica, um jogo da velha contra a IA e projetos no GitHub, com contato por WhatsApp e Instagram. Visual editorial suíço em preto, cinza e vermelho, com nome gigante e foto. Portfolio, dev, CV, freelancer.">
 <meta name="description" content="Apps, automações e assistentes de IA feitos com código próprio. Belo Horizonte, atendimento em todo o Brasil.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
@@ -106,15 +106,17 @@ h2,h3,.fra,.hab p{word-spacing:.09em}.num{font-weight:300;font-variant-numeric:t
 .tre{overflow:hidden}.tre .w{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding-block:clamp(72px,8vw,130px) 0}
 .tre h2{grid-column:1/8;grid-row:1;white-space:nowrap;position:relative;font-size:clamp(100px,17.5vw,300px);line-height:.78;font-weight:850;font-stretch:62%;letter-spacing:-.025em;text-transform:uppercase}
 .tre h2 span{display:block}.tre .num{position:absolute;right:var(--m);top:clamp(72px,8vw,130px);font-size:clamp(22px,2.4vw,40px);line-height:1}
-.tre dl{grid-column:1/6;grid-row:2;margin:clamp(40px,5vw,80px) 0 clamp(72px,8vw,130px)}.tre dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:16px 0}.tre dl div+div{border-top:1px solid var(--fio)}.tre dt{font-weight:750}
+.lado2{grid-column:1/6;grid-row:2;padding:clamp(32px,3.4vw,56px) 0 clamp(72px,8vw,130px)}.tre dl{margin-top:clamp(28px,3vw,48px)}.tre dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:16px 0}.tre dl div+div{border-top:1px solid var(--fio)}.tre dt{font-weight:750}
 .fones{grid-column:7/13;grid-row:1/3;position:relative;height:100%;min-height:640px}.fones img{position:absolute;border:8px solid var(--preto);border-radius:30px;background:var(--preto)}
 .fones img:nth-child(1){width:44%;left:3%;top:40%}.fones img:nth-child(2){width:56%;left:23%;top:9%;z-index:2}.fones img:nth-child(3){width:42%;right:-8%;top:52%;z-index:3}
-@media(max-width:860px){.tre .w{display:block}.tre .num{position:static;display:block;margin-bottom:14px}.tre h2{font-size:33.5vw}.tre dl{margin:36px 0 0}.tre dl div{grid-template-columns:100px minmax(0,1fr)}.fones{height:146vw;min-height:0;margin-top:48px}.fones img{border-width:5px;border-radius:22px}.fones img:nth-child(1){width:48%;left:-14%;top:26%}.fones img:nth-child(2){width:56%;left:21%;top:0}.fones img:nth-child(3){width:46%;right:-14%;top:38%}}
+@media(max-width:860px){.tre .w{display:block}.tre .num{position:static;display:block;margin-bottom:14px}.tre h2{font-size:33.5vw}.lado2{padding-top:32px}.lado2 .acao{width:100%;justify-content:space-between}.tre dl div{grid-template-columns:100px minmax(0,1fr)}.fones{height:146vw;min-height:0;margin-top:48px}.fones img{border-width:5px;border-radius:22px}.fones img:nth-child(1){width:48%;left:-14%;top:26%}.fones img:nth-child(2){width:56%;left:21%;top:0}.fones img:nth-child(3){width:46%;right:-14%;top:38%}}
 </style>
 <section class="sec claro tre" data-tom="claro" aria-labelledby="t2"><div class="w">
 <h2 id="t2" class="sobe"><span>Treino</span><span>e dieta</span></h2><span class="num" aria-hidden="true">02</span>
 <div class="fones"><img src="treino-hoje.webp" width="663" height="1360" loading="lazy" alt="Tela Hoje, com o treino do dia" data-par="-.06"><img src="treino-cardapio.webp" width="663" height="1360" loading="lazy" alt="Cardápio de terça com prato ilustrado, 743 kcal e 59 g de proteína" data-par=".04"><img src="treino-compras.webp" width="663" height="1360" loading="lazy" alt="Lista de compras da semana, com quantidades em peso cru" data-par="-.12"></div>
+<div class="lado2"><button class="acao" id="abrirT" type="button">Testar o app de treino e dieta</button>
 <dl><div><dt>Na academia</dt><dd>Treino do dia já aberto, carga e repetições por série e cronômetro de descanso.</dd></div><div><dt>Na cozinha</dt><dd>Cardápio de 7 dias com porções em gramas e em medida caseira.</dd></div><div><dt>No mercado</dt><dd>A lista de compras sai do cardápio, por dia, semana ou mês, com a carne já convertida para o peso cru.</dd></div><div><dt>Quem usa</dt><dd>Eu, para treinar e comer.</dd></div></dl>
+<p class="peq ap" style="margin-top:16px">A demonstração usa registros fictícios e não salva nada.</p></div>
 </div></section>
 
 <style>
@@ -202,14 +204,14 @@ h2,h3,.fra,.hab p{word-spacing:.09em}.num{font-weight:300;font-variant-numeric:t
 @media(hover:hover){.red a:hover{padding-left:16px}.red a:hover b{text-decoration:underline;text-decoration-color:var(--verm);text-decoration-thickness:3px;text-underline-offset:.3em}}
 @media(max-width:860px){.con h2{font-size:18.4vw;line-height:.9}.fim{gap:32px 0}.fim .acao,.red{grid-column:1/-1}.fim .acao{justify-self:stretch;justify-content:space-between}}
 #demo{width:100vw;height:100dvh;max-width:none;max-height:none;padding:0;border:0;background:var(--preto);color:var(--branco);overflow:hidden}#demo[open]{display:flex;flex-direction:column;animation:cort .6s var(--sai)}
-#demo div{display:flex;justify-content:space-between;align-items:center;padding-left:var(--m);font-weight:650}#demo iframe{flex:1;width:100%;border:0}#fechar{min-height:56px;padding:0 var(--m);border:0;background:var(--verm);color:#fff;font-weight:650}
+#demo div{display:flex;justify-content:space-between;align-items:center;padding-left:var(--m);font-weight:650}#demo iframe{flex:1;width:100%;border:0}@media(min-width:721px){#demo.fone iframe{flex:0 1 860px;width:412px;margin:8px auto 20px;border:8px solid #33363a;border-radius:34px}}#fechar{min-height:56px;padding:0 var(--m);border:0;background:var(--verm);color:#fff;font-weight:650}
 </style>
 <footer class="sec con" id="contato" data-tom="preto"><div class="w">
 <h2 class="sobe"><span>Vamos</span> <span>conversar.</span></h2>
 <div class="fim"><a class="acao ima" href="https://wa.me/5531996392607?text=Oi%2C%20Daniel%21%20Vim%20pelo%20seu%20portf%C3%B3lio.">Chamar no WhatsApp</a>
 <ul class="red"><li><a href="https://wa.me/5531996392607?text=Oi%2C%20Daniel%21%20Vim%20pelo%20seu%20portf%C3%B3lio."><span>WhatsApp</span><b>(31) 99639-2607</b></a></li><li><a href="https://instagram.com/danhcv_"><span>Instagram</span><b>@danhcv_</b></a></li><li><a href="https://github.com/danielhcarvalho"><span>GitHub</span><b>danielhcarvalho</b></a></li></ul></div></div></footer>
 
-<dialog id="demo" aria-label="Demonstração do Patamar"><div><span>Patamar</span><button type="button" id="fechar">Fechar</button></div></dialog>
+<dialog id="demo" aria-label="Demonstração do Patamar"><div><span id="demoT">Patamar</span><button type="button" id="fechar">Fechar</button></div></dialog>
 
 <script>{
 const $=i=>document.getElementById(i),D=document,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,mouse=matchMedia('(hover:hover) and (pointer:fine)').matches;
@@ -240,7 +242,8 @@ D.querySelectorAll('.sobe').forEach(e=>olha.observe(e));
 
 // ---- menu e demonstração
 $('abre').onclick=()=>$('menu').showModal();$('menu').onclick=e=>{if(e.target.closest('a,button'))$('menu').close()};
-$('abrir').onclick=()=>{if(!$('demo').querySelector('iframe')){const f=D.createElement('iframe');f.src='patamar.html';f.title='Demonstração do Patamar';$('demo').append(f)}$('demo').showModal()};
+const testa=(src,nome,fone)=>{const D0=$('demo');let f=D0.querySelector('iframe');if(f?.getAttribute('src')!==src){f?.remove();f=D.createElement('iframe');f.src=src;f.title='Demonstração: '+nome;D0.append(f)}$('demoT').textContent=nome;D0.setAttribute('aria-label','Demonstração: '+nome);D0.classList.toggle('fone',!!fone);D0.showModal()};
+$('abrir').onclick=()=>testa('patamar.html','Patamar');$('abrirT').onclick=()=>testa('treino.html','Treino e dieta',1);
 $('fechar').onclick=()=>$('demo').close();
 
 // ---- conversa. passo: [fala, motivo, [[resposta, próximo passo]]]
