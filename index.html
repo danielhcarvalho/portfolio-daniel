@@ -176,16 +176,17 @@ h2,h3,.fra,.hab p{word-spacing:.09em}.num{font-weight:300;font-variant-numeric:t
 .sob .fra{font-size:clamp(46px,10.2vw,176px);line-height:.92;font-weight:300;font-stretch:92%;letter-spacing:-.045em}.sob .fra b{font-weight:850}
 .fic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 24px;margin:clamp(56px,6vw,100px) 0 clamp(88px,10vw,160px)}.fic dt{color:var(--apoio)}.fic dd{font-size:clamp(20px,1.9vw,29px);line-height:1.22;font-weight:500;margin-top:6px}
 .fic div:nth-child(1){grid-column:4/9}.fic div:nth-child(2){grid-column:9/13}.fic div:nth-child(3){grid-column:4/9}.fic div:nth-child(4){grid-column:9/13}
+.cv{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border:1px solid var(--branco);font-weight:650;text-decoration:none;transition:background .25s,color .25s}.cv:hover{background:var(--branco);color:var(--preto)}.fic .cvl{grid-column:4/9!important}
 .hab li{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px 24px;align-items:baseline;padding:clamp(16px,1.7vw,26px) 0;margin-inline:calc(var(--m)*-1);padding-inline:var(--m)}.hab li+li::before{content:'';position:absolute;inset:0 var(--m) auto;height:1px;background:var(--fio)}
 .hab li::after{content:'';position:absolute;inset:0;background:var(--verm);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--sai)}.hab li>*{position:relative;z-index:1}
 .hab .num{grid-column:1}.hab h3{grid-column:2/4;font-size:17px;font-weight:600}.hab p{grid-column:4/9;font-size:clamp(28px,3.5vw,60px);line-height:1;font-weight:750;font-stretch:72%;letter-spacing:-.025em;transition:font-stretch .5s var(--sai)}.hab .on{grid-column:9/13;font-size:16px;font-weight:400;font-stretch:100%;letter-spacing:0;line-height:1.45;color:var(--apoio)}
 @media(hover:hover){.hab li:hover::after{transform:none}.hab li:hover p:not(.on){font-stretch:92%}.hab li:hover .on{color:#fff}.hab li:hover+li::before{opacity:0}}
-@media(max-width:860px){.fic div:nth-child(n){grid-column:1/-1}.fic{gap:26px}.hab .num{grid-column:1/3}.hab h3{grid-column:3/-1}.hab p,.hab .on{grid-column:3/-1}.hab p:not(.on){font-size:34px;margin:4px 0}}
+@media(max-width:860px){.fic div:nth-child(n),.fic .cvl{grid-column:1/-1!important}.cv{width:100%;justify-content:center}.fic{gap:26px}.hab .num{grid-column:1/3}.hab h3{grid-column:3/-1}.hab p,.hab .on{grid-column:3/-1}.hab p:not(.on){font-size:34px;margin:4px 0}}
 </style>
 <section class="sec grafite sob" id="sobre" data-tom="grafite" aria-labelledby="t6"><div class="w">
 <h2 class="so" id="t6">Sobre mim</h2>
 <p class="fra sobe">Escrevo o código <b>da&nbsp;tela ao&nbsp;servidor.</b></p>
-<dl class="fic"><div><dt>Hoje</dt><dd>Responsável técnico de IA em uma empresa que automatiza o atendimento de clínicas</dd></div><div><dt>Formação</dt><dd>Ciência da Computação na Dom Helder, em curso</dd></div><div><dt>Clientes</dt><dd>De todo o Brasil, com entrega remota</dd></div><div><dt>Base</dt><dd>Belo Horizonte</dd></div></dl>
+<div class="fic"><dl style="display:contents"><div><dt>Hoje</dt><dd>Responsável técnico de IA em uma empresa que automatiza o atendimento de clínicas</dd></div><div><dt>Formação</dt><dd>Ciência da Computação na Dom Helder, em curso</dd></div><div><dt>Clientes</dt><dd>De todo o Brasil, com entrega remota</dd></div><div><dt>Base</dt><dd>Belo Horizonte</dd></div></dl><p class="cvl"><a class="cv" data-cv href="curriculo-daniel-carvalho.pdf" download>Baixar currículo em PDF</a></p></div>
 <h3 class="so">O que uso, por especialidade</h3>
 <ol class="hab">
 <li><span class="num" aria-hidden="true">1</span><h3>Interface</h3><p>React, TypeScript, JavaScript</p><p class="on">React e TypeScript no TicTacAI. JavaScript sem framework no Patamar.</p></li>
@@ -209,7 +210,7 @@ h2,h3,.fra,.hab p{word-spacing:.09em}.num{font-weight:300;font-variant-numeric:t
 <footer class="sec con" id="contato" data-tom="preto"><div class="w">
 <h2 class="sobe"><span>Vamos</span> <span>conversar.</span></h2>
 <div class="fim"><a class="acao ima" href="https://wa.me/5531996392607?text=Oi%2C%20Daniel%21%20Vim%20pelo%20seu%20portf%C3%B3lio.">Chamar no WhatsApp</a>
-<ul class="red"><li><a href="https://wa.me/5531996392607?text=Oi%2C%20Daniel%21%20Vim%20pelo%20seu%20portf%C3%B3lio."><span>WhatsApp</span><b>(31) 99639-2607</b></a></li><li><a href="https://instagram.com/danhcv_"><span>Instagram</span><b>@danhcv_</b></a></li><li><a href="https://github.com/danielhcarvalho"><span>GitHub</span><b>danielhcarvalho</b></a></li></ul></div></div></footer>
+<ul class="red"><li><a href="https://wa.me/5531996392607?text=Oi%2C%20Daniel%21%20Vim%20pelo%20seu%20portf%C3%B3lio."><span>WhatsApp</span><b>(31) 99639-2607</b></a></li><li><a href="https://instagram.com/danhcv_"><span>Instagram</span><b>@danhcv_</b></a></li><li><a href="https://github.com/danielhcarvalho"><span>GitHub</span><b>danielhcarvalho</b></a></li><li><a data-cv href="curriculo-daniel-carvalho.pdf" download><span>Currículo</span><b>Baixar PDF</b></a></li></ul></div></div></footer>
 
 <dialog id="demo" aria-label="Demonstração do Patamar"><div><span id="demoT">Patamar</span><button type="button" id="fechar">Fechar</button></div></dialog>
 
@@ -245,6 +246,9 @@ $('abre').onclick=()=>$('menu').showModal();$('menu').onclick=e=>{if(e.target.cl
 const testa=(src,nome,fone)=>{const D0=$('demo');let f=D0.querySelector('iframe');if(f?.getAttribute('src')!==src){f?.remove();f=D.createElement('iframe');f.src=src;f.title='Demonstração: '+nome;D0.append(f)}$('demoT').textContent=nome;D0.setAttribute('aria-label','Demonstração: '+nome);D0.classList.toggle('fone',!!fone);D0.showModal()};
 $('abrir').onclick=()=>testa('patamar.html','Patamar');$('abrirT').onclick=()=>testa('treino.html','Treino e dieta',1);
 $('fechar').onclick=()=>$('demo').close();
+
+// ---- currículo: dentro do Claude o download direto é bloqueado, então usa o arquivo do GitHub
+if(window.claude||/claude/.test(location.hostname))D.querySelectorAll('[data-cv]').forEach(a=>{a.href='https://github.com/danielhcarvalho/portfolio-daniel/raw/main/curriculo-daniel-carvalho.pdf';a.removeAttribute('download')});
 
 // ---- conversa. passo: [fala, motivo, [[resposta, próximo passo]]]
 const HOR=[['Terça, 9h, Dra. Marina','ident'],['Terça, 14h30, Dr. Paulo','ident'],['Quarta, 10h, Dr. Paulo','ident']];
