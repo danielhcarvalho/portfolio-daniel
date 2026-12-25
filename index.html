@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Daniel Carvalho, desenvolvedor</title>
+<meta name="claude:search" content="Portfólio de Daniel Carvalho, desenvolvedor fullstack de Belo Horizonte. Mostra o Patamar, um CRM com demonstração que abre na página, um app de treino e dieta, uma conversa simulada com assistente de IA de clínica, um jogo da velha contra a IA e projetos no GitHub, com contato por WhatsApp e Instagram. Visual editorial suíço em preto, cinza e vermelho, com nome gigante e foto. Portfolio, dev, CV, freelancer.">
+<meta name="description" content="Apps, automações e assistentes de IA feitos com código próprio. Belo Horizonte, atendimento em todo o Brasil.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
+<style>
+/* Sistema: uma família (Archivo, largura de 62 a 125), três neutros e um vermelho (matiz 355).
+   A marca é o cursor de texto: logo, item ativo do menu, fundo da foto e fim da página. */
+:root{color-scheme:dark;--preto:#0a0a0b;--grafite:#17181a;--claro:#e4e5e6;--branco:#f3f3f3;--verm:#e3192a;--m:clamp(20px,3.2vw,56px);--sai:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--preto);color:var(--branco);font:400 17px/1.5 Archivo,'Helvetica Neue',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}button{font:inherit;color:inherit;cursor:pointer}
+.sec{--fundo:var(--preto);--tinta:var(--branco);--apoio:#a5a8ad;--fio:#33363a;background:var(--fundo);color:var(--tinta);position:relative}
+.sec.claro{--fundo:var(--claro);--tinta:var(--preto);--apoio:#4e5155;--fio:#b5b8bb}.sec.grafite{--fundo:var(--grafite)}
+.w{padding-inline:var(--m);max-width:1920px;margin-inline:auto}.ap{color:var(--apoio)}.peq{font-size:14px;line-height:1.45}
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.acao{display:inline-flex;align-items:center;gap:14px;min-height:52px;padding:0 22px;border:0;border-radius:0;background:var(--verm);color:#fff;font-weight:650;text-decoration:none;transition:background .25s,color .25s}
+.acao::after{content:'';width:9px;height:20px;background:currentColor;transition:width .35s var(--sai)}.acao:hover{background:#fff;color:var(--preto)}.acao:hover::after{width:26px;background:var(--verm)}
+.lk{display:inline-flex;align-items:center;min-height:44px;font-weight:600;transition:text-decoration-thickness .2s}.lk:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h2,h3,.fra,.z,.hab p{word-spacing:.09em}.num{font-weight:300;font-variant-numeric:tabular-nums}
+.js .sobe{clip-path:inset(0 0 100% 0);transform:translateY(40px);transition:clip-path .9s var(--sai),transform .9s var(--sai)}.js .sobe.vi{clip-path:inset(-20% -5% -20% -5%);transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .sobe{clip-path:none;transform:none}}
+</style></head><body>
+
+<style>
+.pula{position:fixed;left:8px;top:-80px;z-index:60;background:#fff;color:#000;padding:12px 16px}.pula:focus{top:8px}
+#nav{position:fixed;inset:0 0 auto;z-index:40;color:var(--branco);transition:transform .45s var(--sai),background .3s,color .3s}
+#nav.some{transform:translateY(-100%)}#nav.solto{background:var(--preto)}#nav.solto[data-tom=claro]{background:var(--claro);color:var(--preto)}#nav.solto[data-tom=grafite]{background:var(--grafite)}#nav.solto[data-tom=verm]{background:var(--verm)}
+#nav .w{display:flex;align-items:center;gap:32px;height:68px;transition:height .3s}#nav.solto .w{height:56px}
+.marca{display:flex;align-items:center;min-height:44px;margin-right:auto}.marca svg{height:30px;width:auto}
+#rota{display:flex;gap:30px;position:relative}#rota a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:550}
+#cur{position:absolute;left:0;top:50%;width:6px;height:18px;margin-top:-9px;background:var(--verm);opacity:0;transition:transform .5s var(--sai),opacity .3s}[data-tom=verm] #cur{background:#fff}
+#abre{display:none;background:none;border:0;min-height:44px;padding:0;font-weight:650}
+#menu{border:0;padding:0;width:100%;height:100dvh;max-width:none;max-height:none;background:var(--verm);color:#fff}#menu[open]{display:flex;flex-direction:column;animation:cort .5s var(--sai)}
+@keyframes cort{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+#menu button{align-self:flex-end;background:none;border:0;min-height:68px;padding:0 var(--m);font-weight:650}#menu nav{margin:auto 0 0;padding:0 var(--m) 28px;display:grid}
+#menu nav a{font-size:clamp(56px,19vw,120px);line-height:.95;font-weight:800;font-stretch:62%;letter-spacing:-.02em;text-decoration:none}
+@media(max-width:720px){#rota{display:none}#abre{display:block}}
+</style>
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<header id="nav" data-tom="preto"><div class="w">
+<a class="marca" href="#inicio" aria-label="Daniel Carvalho, início"><svg viewBox="0 0 74 38" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 4h13c10 0 16 6 16 15s-6 15-16 15H0zm8 7v16h5c5 0 8-3 8-8s-3-8-8-8z"/><path fill="none" stroke="currentColor" stroke-width="8" d="M57 11.5A11 11 0 1 0 57 26.5"/><path fill="var(--logo,#e3192a)" d="M67 0h6v38h-6z"/></svg></a>
+<nav id="rota" aria-label="Principal"><i id="cur" aria-hidden="true"></i><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+<button id="abre" type="button" aria-haspopup="dialog">Menu</button></div></header>
+<dialog id="menu" aria-label="Menu"><button type="button">Fechar</button><nav aria-label="Menu"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav></dialog>
+
+<style>
+.hero{--h:clamp(600px,min(100svh,60vw),1120px);height:var(--h);overflow:hidden}
+.nome{position:absolute;inset-inline:var(--m);display:flex;justify-content:space-between;font-weight:850;line-height:.72;letter-spacing:-.035em;white-space:nowrap;text-transform:uppercase;pointer-events:none}
+.nome span{display:block;font-stretch:100%}.n1{top:calc(68px + 2vw);font-size:23.4vw;padding-top:.02em}.n2{bottom:var(--m);font-size:16vw;z-index:3}
+.barra{position:absolute;left:53%;top:0;bottom:0;width:24vw;background:var(--verm)}
+.eu{position:absolute;z-index:2;bottom:0;left:calc(66.5% - var(--h)*.376);height:calc(var(--h)*.94);width:calc(var(--h)*.752)}
+.eu img{height:100%;width:100%;filter:grayscale(1) contrast(1.12) brightness(1.08);-webkit-mask:linear-gradient(90deg,#0000,#000 12% 88%,#0000);mask:linear-gradient(90deg,#0000,#000 12% 88%,#0000)}
+.diz{position:absolute;z-index:4;left:var(--m);top:calc(68px + 2vw + 17.6vw + 2.6vw);width:min(36vw,520px)}.diz p{font-size:clamp(18px,min(2vw,3.1svh),32px);line-height:1.22;font-weight:500;text-wrap:balance}
+.vai{position:absolute;z-index:4;right:var(--m);bottom:calc(var(--m) + 11.6vw + 2.4vw)}
+.js .barra{animation:cresce 1s var(--sai) both}.js .n1 span,.js .n2 span{animation:letra .9s var(--sai) calc(.35s + var(--i)*.04s) both}.js .eu{animation:chega 1s var(--sai) .3s both}.js .diz,.js .vai{animation:clareia .6s 1s both}
+@keyframes cresce{0%{clip-path:inset(44% 96% 44% 0)}35%{clip-path:inset(0 96% 0 0)}100%{clip-path:inset(0)}}@keyframes letra{from{transform:translateY(110%);opacity:0}}@keyframes chega{from{transform:translateY(12%);opacity:0}}@keyframes clareia{from{opacity:0}}
+@media(max-width:1100px){.vai{right:auto;left:var(--m)}}
+@media(max-width:720px){
+.hero{height:auto;overflow:hidden}.hero{--p:clamp(500px,calc(100svh - 236px),680px)}.palco{position:relative;height:var(--p)}
+.n1{top:76px;bottom:auto;left:var(--m);right:auto;writing-mode:vertical-rl;transform:rotate(180deg);height:calc(100% - 76px - 25vw);font-size:min(30vw,150px,calc((var(--p) - 76px - 25vw)/3.7));line-height:.74;justify-content:space-between;letter-spacing:0}.n1 span{font-stretch:88%}
+.n2{bottom:10px;font-size:20.6vw}.n2 span{font-stretch:76%}
+.barra{left:44%;width:56%}.eu{left:auto;right:-21vw;width:112vw;height:auto;aspect-ratio:4/5;max-height:none}
+.diz{position:static;width:auto;padding:26px var(--m) 20px}.diz p{font-size:24px}.vai{position:static;display:block;padding:0 var(--m) 40px}.vai .acao{width:100%;justify-content:space-between}}
+@media(min-width:721px){.palco{display:contents}}
+</style>
+<main id="conteudo">
+<section class="sec hero" id="inicio" data-tom="preto"><h1 class="so">Daniel Carvalho, desenvolvedor fullstack em Belo Horizonte</h1>
+<div class="palco"><div class="barra" aria-hidden="true"></div><div class="nome n1" aria-hidden="true" data-nome="Daniel"></div>
+<div class="eu"><img src="daniel.webp" width="1000" height="1250" fetchpriority="high" alt="Retrato de Daniel Carvalho, de camiseta preta, olhando para a câmera"></div>
+<div class="nome n2" aria-hidden="true" data-nome="Carvalho"></div></div>
+<div class="diz"><p>Desenvolvo apps e assistentes de IA que trabalham todo dia. Fullstack em Belo Horizonte.</p></div>
+<div class="vai"><a class="acao ima" href="https://wa.me/5531996392607">Chamar no WhatsApp</a></div></section>
+
+<div id="projetos">
+<style>
+.pat{padding-block:clamp(96px,12vw,200px) clamp(72px,9vw,150px);overflow:hidden}
+.pat h2{font-size:clamp(58px,15.6vw,268px);line-height:.8;font-weight:850;font-stretch:112%;letter-spacing:-.055em;margin-left:-.05em}
+.pat .cab{display:flex;align-items:flex-start;gap:2vw}.pat .num{font-size:clamp(22px,2.4vw,40px);line-height:1}
+.vit{position:relative;margin-top:calc(clamp(58px,15.6vw,268px)*-.1);display:block;width:100%;padding:0;border:0;background:none;text-align:left;margin-left:calc(var(--m)*0)}
+.vit .g{display:block;width:88%;margin-left:auto;overflow:hidden;background:#17181a}.vit .g img{width:100%;transition:transform 1.2s var(--sai)}.vit:hover .g img{transform:scale(1.025)}
+.vit .c{position:absolute;left:0;bottom:-9%;width:21%;border:1px solid #44474c;transition:transform .8s var(--sai)}.vit:hover .c{transform:translateY(-3%)}
+.vit .tes{position:absolute;right:0;bottom:0;background:var(--verm);color:#fff;font-weight:650;padding:18px 24px;min-height:60px;transition:padding .5s var(--sai)}.vit:hover .tes{padding-right:64px}
+.pat .tx{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;margin-top:clamp(72px,8vw,120px)}
+.pat .tx>p{grid-column:4/8;font-size:clamp(19px,1.7vw,26px);line-height:1.32}.pat .tx>div{grid-column:9/13;align-self:end}
+.regua{position:relative;height:190px;margin-top:clamp(56px,6vw,96px);background:repeating-linear-gradient(90deg,var(--fio) 0 1px,#0000 1px calc(100%/20)) 0 100%/100% 14px no-repeat;border-bottom:1px solid var(--apoio)}
+.regua li{position:absolute;bottom:0;padding-left:14px;width:max-content;max-width:300px;line-height:1.35;text-wrap:balance}.regua li::before{content:'';position:absolute;left:0;top:4px;bottom:0;width:1px;background:var(--branco)}.regua b{display:block;font-size:26px;line-height:1.1;font-weight:750}
+.regua li:nth-child(1){left:0;height:100px}.regua li:nth-child(2){left:70%;height:190px}.regua li:nth-child(3){left:80%;height:100px}.regua li:nth-child(3)::before{width:9px;background:var(--verm)}.regua li:nth-child(3){padding-left:22px}
+@media(max-width:720px){.pat h2{font-size:19.4vw;font-stretch:88%}.pat .cab{flex-direction:column;gap:14px}.vit{margin-top:-3vw}.vit .g{display:none}.vit .c{position:static;width:78%;margin-left:auto}.vit .tes{right:auto;left:0;bottom:32px}.pat .tx{display:block;margin-top:44px}.pat .tx>div{margin-top:20px}.regua{height:300px}.regua li{max-width:none}.regua li:nth-child(1){height:290px}.regua li:nth-child(2){left:34%;height:200px;width:66%}.regua li:nth-child(3){left:46%;height:122px;width:54%}}
+</style>
+<section class="sec pat" data-tom="preto" aria-labelledby="t1"><div class="w">
+<div class="cab"><h2 id="t1" class="sobe">Patamar</h2><span class="num" aria-hidden="true">01</span></div>
+<button class="vit" id="abrir" type="button" aria-label="Testar o Patamar, abre a demonstração"><span class="g" data-par=".06"><img src="patamar-visao.webp" width="2240" height="1399" loading="lazy" alt=""></span><img class="c" src="patamar-celular.webp" width="780" height="1414" loading="lazy" alt="" data-par="-.05"><span class="tes">Testar o Patamar</span></button>
+<div class="tx"><p>Um CRM que não deixa o contato esfriar. Cada lead anda por seis etapas e não entra sem horário. Quando a venda fecha, ele vira cliente, com CNPJ, endereço e as pessoas com quem falar.</p>
+<div class="ap"><p>HTML, CSS e JavaScript, sem framework.</p><p>A demonstração usa dados fictícios e não salva nada.</p></div></div>
+<h3 class="so">Os três avisos de um contato marcado para as 10h</h3>
+<ol class="regua"><li><b>6h</b>A lista com todos os contatos do dia</li><li><b>9h30</b>O aviso para se preparar</li><li><b>10h</b>O aviso para ligar, com o histórico na tela</li></ol>
+<p class="peq ap" style="margin-top:14px">Exemplo de um contato marcado para as 10h.</p>
+</div></section>
+
+<style>
+.tre{overflow:hidden}.tre .w{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding-block:clamp(72px,8vw,130px) 0}
+.tre h2{grid-column:1/8;grid-row:1;white-space:nowrap;position:relative;font-size:clamp(100px,17.5vw,300px);line-height:.78;font-weight:850;font-stretch:62%;letter-spacing:-.025em;text-transform:uppercase}
+.tre h2 span{display:block}.tre .num{position:absolute;right:var(--m);top:clamp(72px,8vw,130px);font-size:clamp(22px,2.4vw,40px);line-height:1}
+.tre dl{grid-column:1/6;grid-row:2;margin:clamp(40px,5vw,80px) 0 clamp(72px,8vw,130px)}.tre dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:16px 0}.tre dl div+div{border-top:1px solid var(--fio)}.tre dt{font-weight:750}
+.fones{grid-column:7/13;grid-row:1/3;position:relative;height:100%;min-height:640px}.fones img{position:absolute;border:8px solid var(--preto);border-radius:30px;background:var(--preto)}
+.fones img:nth-child(1){width:44%;left:3%;top:40%}.fones img:nth-child(2){width:56%;left:23%;top:9%;z-index:2}.fones img:nth-child(3){width:42%;right:-8%;top:52%;z-index:3}
+@media(max-width:860px){.tre .w{display:block}.tre .num{position:static;display:block;margin-bottom:14px}.tre h2{font-size:33.5vw}.tre dl{margin:36px 0 0}.tre dl div{grid-template-columns:100px minmax(0,1fr)}.fones{height:146vw;min-height:0;margin-top:48px}.fones img{border-width:5px;border-radius:22px}.fones img:nth-child(1){width:48%;left:-14%;top:26%}.fones img:nth-child(2){width:56%;left:21%;top:0}.fones img:nth-child(3){width:46%;right:-14%;top:38%}}
+</style>
+<section class="sec claro tre" data-tom="claro" aria-labelledby="t2"><div class="w">
+<h2 id="t2" class="sobe"><span>Treino</span><span>e dieta</span></h2><span class="num" aria-hidden="true">02</span>
+<div class="fones"><img src="treino-hoje.webp" width="663" height="1360" loading="lazy" alt="Tela Hoje, com o treino do dia" data-par="-.06"><img src="treino-cardapio.webp" width="663" height="1360" loading="lazy" alt="Cardápio de terça com prato ilustrado, 743 kcal e 59 g de proteína" data-par=".04"><img src="treino-compras.webp" width="663" height="1360" loading="lazy" alt="Lista de compras da semana, com quantidades em peso cru" data-par="-.12"></div>
+<dl><div><dt>Na academia</dt><dd>Treino do dia já aberto, carga e repetições por série e cronômetro de descanso.</dd></div><div><dt>Na cozinha</dt><dd>Cardápio de 7 dias com porções em gramas e em medida caseira.</dd></div><div><dt>No mercado</dt><dd>A lista de compras sai do cardápio, por dia, semana ou mês, com a carne já convertida para o peso cru.</dd></div><div><dt>Quem usa</dt><dd>Eu, para treinar e comer.</dd></div></dl>
+</div></section>
+
+<style>
+.ia{padding-block:clamp(88px,10vw,170px)}.ia .cab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:28px 24px;align-items:end}
+.ia h2{grid-column:1/12;font-size:clamp(44px,8.6vw,150px);line-height:.88;font-weight:800;font-stretch:84%;letter-spacing:-.04em;text-wrap:balance}.ia .cab .num{align-self:start;text-align:right;font-size:clamp(22px,2.4vw,40px);line-height:1}
+.ia .cab p{grid-column:4/9;font-size:clamp(18px,1.4vw,21px)}.ia .cab p+p{grid-column:9/13}
+.conv{margin-top:clamp(48px,5vw,80px);background:var(--grafite)}
+.conv .top,.ln{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px}.conv .top{padding:0 clamp(18px,2.4vw,40px);min-height:64px;align-items:center;border-bottom:1px solid var(--fio);font-weight:650}
+.conv .top div{display:flex;justify-content:space-between;align-items:center}.conv .top button{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:.22em}
+#msgs{height:clamp(320px,46vh,440px);overflow-y:auto;padding:clamp(18px,2.4vw,40px);display:flex;flex-direction:column;gap:26px}
+#msgs>:first-child{margin-top:auto}.ln{animation:entra .5s var(--sai)}.ln>p:first-child{font-size:clamp(20px,2vw,30px);line-height:1.22;font-weight:500;white-space:pre-line}.ln .nt{color:#b9bcc0;padding-top:.4em}.ln.pac>p{grid-column:1;justify-self:end;background:var(--branco);color:var(--preto);padding:12px 16px;font-size:18px}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+#ops{display:flex;flex-wrap:wrap;gap:1px;min-height:64px;background:var(--fio);border-top:1px solid var(--fio)}
+#ops button{flex:1 1 auto;min-height:64px;border:0;border-radius:0;padding:12px clamp(18px,2.4vw,40px);background:var(--preto);text-align:left;font-weight:600;font-size:18px;transition:background .2s}#ops button:hover{background:var(--verm)}#ops:empty{background:var(--grafite)}
+@media(max-width:860px){.ia h2{grid-column:1/-1}.ia .cab .num{grid-column:1/-1;grid-row:1;text-align:left}.ia .cab p,.ia .cab p+p{grid-column:1/-1}.conv{margin-inline:calc(var(--m)*-1)}.conv .top{grid-template-columns:1fr}.conv .top>span{display:none}.ln{grid-template-columns:1fr;gap:6px}.ln .nt{font-size:15px;padding:0 0 0 24px}#ops button{flex-basis:100%;min-height:56px}#msgs{height:380px}}
+</style>
+<section class="sec ia" data-tom="preto" aria-labelledby="t3"><div class="w">
+<div class="cab"><h2 id="t3" class="sobe">Assistentes que marcam consulta pelo WhatsApp</h2><span class="num" aria-hidden="true">03</span>
+<p>Projeto e ajusto assistentes de IA para clínicas de oftalmologia, ortopedia e diagnóstico. Eles consultam a agenda, marcam, remarcam e passam para uma pessoa quando o assunto sai do combinado.</p><p class="ap">O difícil é a ordem das perguntas. Teste a conversa e veja o motivo de cada passo.</p></div>
+<div class="conv"><div class="top"><div><span>Clínica de exemplo</span><button type="button" id="reini">Recomeçar</button></div><span>Por que ele fez isso</span></div><div id="msgs" role="log" aria-label="Conversa" tabindex="0"></div><div id="ops"></div></div>
+<p class="peq ap" style="margin-top:14px">Simulação com roteiro fixo e dados fictícios. Não é o sistema de um cliente.</p>
+</div></section>
+
+<style>
+.git{padding-block:clamp(72px,8vw,130px)}.git .w{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(56px,6vw,96px) 24px}
+.tic{grid-column:1/8;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,2.6vw,44px);align-items:end}.git h2{font-size:clamp(44px,5.4vw,92px);line-height:.88;font-weight:850;font-stretch:78%;letter-spacing:-.035em}
+.git .num{display:block;font-size:clamp(22px,2.4vw,40px);line-height:1;margin-bottom:18px}.git .t p{margin:16px 0 8px}
+#tab{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--preto);aspect-ratio:1}
+#tab button{border:0;border-radius:0;background:var(--claro);padding:22%;transition:background .2s}#tab button:not([aria-disabled=true]):hover{background:#cfd1d3}#tab svg{display:block;width:100%;overflow:visible}#tab .v{background:var(--verm)}#tab .v svg{stroke:#fff}
+#tab svg{stroke:var(--preto);stroke-width:14;fill:none}#tab .ia svg{stroke:var(--verm)}#tab .ia.v svg{stroke:#fff}
+.pla{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px;margin-top:8px}.pla button{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:.22em;font-weight:600;flex:none}
+.sus{grid-column:9/13;align-self:end}.olho{position:relative;overflow:hidden;aspect-ratio:16/9;margin-bottom:28px;background:var(--preto)}.olho img{position:absolute;width:150%;max-width:none;left:-24%;top:-90%;filter:grayscale(1) contrast(1.15) brightness(1.1)}
+.olho::after{content:'';position:absolute;inset:11% 10%;background:linear-gradient(#fff 0 0) 0 0,linear-gradient(#fff 0 0) 0 0,linear-gradient(#fff 0 0) 100% 0,linear-gradient(#fff 0 0) 100% 0,linear-gradient(#fff 0 0) 0 100%,linear-gradient(#fff 0 0) 0 100%,linear-gradient(#fff 0 0) 100% 100%,linear-gradient(#fff 0 0) 100% 100%;background-size:26px 3px,3px 26px;background-repeat:no-repeat;transition:inset .6s var(--sai)}.sus:hover .olho::after{inset:20% 22%}
+@media(max-width:1000px){.tic,.sus{grid-column:1/-1}.sus{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end}.olho{margin:0}}@media(max-width:640px){.tic,.sus{grid-template-columns:1fr}.tic .t{order:-1}.git h2{font-size:17vw}}
+</style>
+<section class="sec claro git" data-tom="claro" aria-label="Código aberto no GitHub"><div class="w">
+<article class="tic"><div><div id="tab" role="group" aria-label="Tabuleiro do jogo da velha"></div><div class="pla"><span id="placar" role="status"></span><button type="button" id="nova">Nova partida</button></div></div>
+<div class="t"><span class="num" aria-hidden="true">04</span><h2 class="sobe">TicTacAI</h2><p>Jogo da velha em que a IA simula todas as jogadas possíveis com minimax e poda alfa-beta. No difícil, o melhor que você consegue é empatar.</p><p class="peq ap">React e TypeScript. O tabuleiro desta página é uma versão reduzida, escrita para esta página.</p><a class="lk" href="https://github.com/danielhcarvalho/TicTacAI">Código do TicTacAI no GitHub</a></div></article>
+<article class="sus"><div class="olho"><img src="daniel.webp" width="1000" height="1250" loading="lazy" alt=""></div><div class="t"><span class="num" aria-hidden="true">05</span><h2 class="sobe">SUSID</h2><p>Usa a câmera para estimar idade e expressão do rosto. O reconhecimento roda no navegador, sem enviar a imagem a um servidor.</p><p class="peq ap">JavaScript e TensorFlow.js. A imagem é uma ilustração.</p><a class="lk" href="https://github.com/danielhcarvalho/face_rec">Código do SUSID no GitHub</a></div></article>
+</div></section></div>
+
+<style>
+.sob{padding-block:clamp(88px,10vw,170px)}
+.sob .fra{font-size:clamp(46px,10.2vw,176px);line-height:.92;font-weight:300;font-stretch:92%;letter-spacing:-.045em}.sob .fra b{font-weight:850}
+.fic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 24px;margin:clamp(56px,6vw,100px) 0 clamp(88px,10vw,160px)}.fic dt{color:var(--apoio)}.fic dd{font-size:clamp(20px,1.9vw,29px);line-height:1.22;font-weight:500;margin-top:6px}
+.fic div:nth-child(1){grid-column:4/9}.fic div:nth-child(2){grid-column:9/13}.fic div:nth-child(3){grid-column:4/9}.fic div:nth-child(4){grid-column:9/13}
+.hab li{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px 24px;align-items:baseline;padding:clamp(16px,1.7vw,26px) 0;margin-inline:calc(var(--m)*-1);padding-inline:var(--m)}.hab li+li::before{content:'';position:absolute;inset:0 var(--m) auto;height:1px;background:var(--fio)}
+.hab li::after{content:'';position:absolute;inset:0;background:var(--verm);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--sai)}.hab li>*{position:relative;z-index:1}
+.hab .num{grid-column:1}.hab h3{grid-column:2/4;font-size:17px;font-weight:600}.hab p{grid-column:4/9;font-size:clamp(28px,3.5vw,60px);line-height:1;font-weight:750;font-stretch:72%;letter-spacing:-.025em;transition:font-stretch .5s var(--sai)}.hab .on{grid-column:9/13;font-size:16px;font-weight:400;font-stretch:100%;letter-spacing:0;line-height:1.45;color:var(--apoio)}
+@media(hover:hover){.hab li:hover::after{transform:none}.hab li:hover p:not(.on){font-stretch:92%}.hab li:hover .on{color:#fff}.hab li:hover+li::before{opacity:0}}
+@media(max-width:860px){.fic div:nth-child(n){grid-column:1/-1}.fic{gap:26px}.hab .num{grid-column:1/3}.hab h3{grid-column:3/-1}.hab p,.hab .on{grid-column:3/-1}.hab p:not(.on){font-size:34px;margin:4px 0}}
+</style>
+<section class="sec grafite sob" id="sobre" data-tom="grafite" aria-labelledby="t6"><div class="w">
+<h2 class="so" id="t6">Sobre mim</h2>
+<p class="fra sobe">Escrevo o código <b>da&nbsp;tela ao&nbsp;servidor.</b></p>
+<dl class="fic"><div><dt>Hoje</dt><dd>Responsável técnico de IA em uma empresa que automatiza o atendimento de clínicas</dd></div><div><dt>Formação</dt><dd>Ciência da Computação na Dom Helder, em curso</dd></div><div><dt>Clientes</dt><dd>De todo o Brasil, com entrega remota</dd></div><div><dt>Base</dt><dd>Belo Horizonte</dd></div></dl>
+<h3 class="so">O que uso, por especialidade</h3>
+<ol class="hab">
+<li><span class="num" aria-hidden="true">1</span><h3>Interface</h3><p>React, TypeScript, JavaScript</p><p class="on">React e TypeScript no TicTacAI. JavaScript sem framework no Patamar.</p></li>
+<li><span class="num" aria-hidden="true">2</span><h3>Servidor</h3><p>Node.js, Python</p><p class="on">Automações e sistemas com código próprio.</p></li>
+<li><span class="num" aria-hidden="true">3</span><h3>Integração</h3><p>API, webhook</p><p class="on">Os assistentes consultam a agenda da clínica e gravam nela.</p></li>
+<li><span class="num" aria-hidden="true">4</span><h3>Inteligência artificial</h3><p>Assistentes, minimax, TensorFlow.js</p><p class="on">Conversa nas clínicas, decisão no TicTacAI e visão no SUSID.</p></li></ol>
+</div></section>
+</main>
+
+<style>
+.con{--fundo:var(--verm);--tinta:#fff;min-height:min(100svh,980px);display:flex;flex-direction:column;overflow:hidden}.con .w{width:100%;display:flex;flex-direction:column;flex:1;padding-block:clamp(96px,10vw,160px) var(--m)}
+.con h2{font-size:clamp(34px,4.6vw,78px);line-height:.98;font-weight:500;letter-spacing:-.035em;max-width:17ch;text-wrap:balance}
+.fim{margin-top:auto;padding-top:64px}.z{display:flex;align-items:center;gap:.1em;font-size:15vw;font-weight:850;font-stretch:80%;line-height:.86;letter-spacing:-.045em;text-decoration:none;white-space:nowrap;transition:font-stretch .6s var(--sai)}
+.z::after{content:'';flex:none;width:.16em;height:.74em;background:var(--preto);animation:pisca 1.1s steps(1) infinite}@keyframes pisca{50%{opacity:0}}@media(hover:hover){.z:hover{font-stretch:86%}}
+.red{display:flex;flex-wrap:wrap;gap:0 40px;justify-content:space-between;margin-top:clamp(28px,3vw,48px);font-size:clamp(18px,1.5vw,22px)}
+@media(min-width:1680px){.z{font-size:248px}}@media(max-width:720px){.con{min-height:660px}.z{font-size:16.6vw;font-stretch:68%}.red{flex-direction:column}.red a{min-height:52px}}
+#demo{width:100vw;height:100dvh;max-width:none;max-height:none;padding:0;border:0;background:var(--preto);color:var(--branco);overflow:hidden}#demo[open]{display:flex;flex-direction:column;animation:cort .6s var(--sai)}
+#demo div{display:flex;justify-content:space-between;align-items:center;padding-left:var(--m);font-weight:650}#demo iframe{flex:1;width:100%;border:0}#fechar{min-height:56px;padding:0 var(--m);border:0;background:var(--verm);color:#fff;font-weight:650}
+</style>
+<footer class="sec con" id="contato" data-tom="verm"><div class="w"><h2 class="sobe">Tem um processo que ainda depende de planilha ou papel?</h2>
+<div class="fim"><a class="z" href="https://wa.me/5531996392607" aria-label="WhatsApp (31) 99639-2607">31 99639-2607</a>
+<div class="red"><a class="lk" href="https://wa.me/5531996392607">Chamar no WhatsApp</a><a class="lk" href="https://instagram.com/danhcv_">Instagram @danhcv_</a><a class="lk" href="https://github.com/danielhcarvalho">GitHub danielhcarvalho</a></div></div></div></footer>
+
+<dialog id="demo" aria-label="Demonstração do Patamar"><div><span>Patamar</span><button type="button" id="fechar">Fechar</button></div></dialog>
+
+<script>{
+const $=i=>document.getElementById(i),D=document,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,mouse=matchMedia('(hover:hover) and (pointer:fine)').matches;
+D.documentElement.classList.add('js');
+
+// ---- nome: cada letra é um eixo de largura que reage ao cursor
+const linhas=[...D.querySelectorAll('[data-nome]')].map(el=>{const ls=[...el.dataset.nome].map((c,i)=>{const s=D.createElement('span');s.textContent=c;s.style.setProperty('--i',i);el.append(s);return{s,w:100,alvo:100}});return ls});
+if(mouse&&!calmo&&innerWidth>720){let q=0;
+ const passo=()=>{q=0;let anda=false;for(const ls of linhas)for(const l of ls){l.w+=(l.alvo-l.w)*.14;if(Math.abs(l.alvo-l.w)>.15)anda=true;l.s.style.fontStretch=l.w.toFixed(1)+'%'}if(anda)q=requestAnimationFrame(passo)};
+ const pede=()=>{if(!q)q=requestAnimationFrame(passo)};
+ $('inicio').addEventListener('pointermove',e=>{const u=e.clientX/innerWidth;for(const ls of linhas){const f=ls.map((_,i)=>Math.exp(-(((i+.5)/ls.length-u)**2)/.03)),m=f.reduce((a,b)=>a+b)/f.length;ls.forEach((l,i)=>l.alvo=Math.max(66,Math.min(124,100+(f[i]-m)*40)))}pede()});
+ $('inicio').addEventListener('pointerleave',()=>{linhas.flat().forEach(l=>l.alvo=100);pede()});
+ // botão principal acompanha o cursor de perto
+ D.querySelectorAll('.ima').forEach(b=>{b.style.transition='transform .4s var(--sai),background .25s,color .25s';b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.12}px,${(e.clientY-r.top-r.height/2)*.25}px)`};b.onpointerleave=()=>b.style.transform=''})}
+
+// ---- cabeçalho, seção ativa e profundidade
+const nav=$('nav'),cur=$('cur'),secs=[...D.querySelectorAll('[data-tom]:not(#nav)')],links=[...$('rota').querySelectorAll('a')],par=calmo?[]:[...D.querySelectorAll('[data-par]')];
+let y0=scrollY,marc=0;
+const rola=()=>{marc=0;const y=scrollY,H=innerHeight;
+ nav.classList.toggle('solto',y>60);if(Math.abs(y-y0)>6){nav.classList.toggle('some',y>y0&&y>H*.6&&!nav.matches(':focus-within'));y0=y}
+ const s=secs.filter(x=>x.getBoundingClientRect().top<=40).pop()||secs[0];nav.dataset.tom=s.dataset.tom;nav.style.setProperty('--logo',s.dataset.tom=='verm'?'#0a0a0b':'#e3192a');
+ const at=['contato','sobre','projetos'].find(i=>$(i).getBoundingClientRect().top<H*.45),l=links.find(a=>a.hash=='#'+at);
+ links.forEach(a=>a===l?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));cur.style.opacity=l?1:0;if(l)cur.style.transform=`translateX(${l.offsetLeft-13}px)`;
+ for(const e of par){const r=e.parentElement.getBoundingClientRect();if(r.bottom>-200&&r.top<H+200)e.style.translate=`0 ${((r.top+r.height/2-H/2)*e.dataset.par).toFixed(1)}px`}};
+addEventListener('scroll',()=>{if(!marc)marc=requestAnimationFrame(rola)},{passive:true});addEventListener('resize',rola);rola();
+const olha=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vi');olha.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+D.querySelectorAll('.sobe').forEach(e=>olha.observe(e));
+
+// ---- menu e demonstração
+$('abre').onclick=()=>$('menu').showModal();$('menu').onclick=e=>{if(e.target.closest('a,button'))$('menu').close()};
+$('abrir').onclick=()=>{if(!$('demo').querySelector('iframe')){const f=D.createElement('iframe');f.src='patamar.html';f.title='Demonstração do Patamar';$('demo').append(f)}$('demo').showModal()};
+$('fechar').onclick=()=>$('demo').close();
+
+// ---- conversa. passo: [fala, motivo, [[resposta, próximo passo]]]
+const HOR=[['Terça, 9h, Dra. Marina','ident'],['Terça, 14h30, Dr. Paulo','ident'],['Quarta, 10h, Dr. Paulo','ident']];
+const R={
+ini:['Olá! Posso marcar uma consulta, remarcar ou chamar alguém da equipe. O que você precisa?','Ele começa dizendo o que sabe fazer. Assim o paciente não pede algo que ele não resolve.',[['Marcar consulta','med'],['Remarcar','rem'],['Falar com uma pessoa','hum']]],
+med:['Claro. Você prefere algum médico?','A preferência muda a busca na agenda. Por isso esta pergunta vem antes dos horários.',[['Dra. Marina','marina'],['Tanto faz','todos']]],
+marina:['A Dra. Marina tem estes horários:\n\nTerça, 9h\nQuinta, 11h','Os horários aparecem antes de pedir dados pessoais. Se nenhum servir, o paciente não preencheu nada à toa.',[['Terça, 9h','ident'],['Quinta, 11h','ident']]],
+todos:['Encontrei estes horários:\n\nDra. Marina\nTerça, 9h\n\nDr. Paulo\nTerça, 14h30\nQuarta, 10h','Sem preferência, ele busca a agenda de cada médico e agrupa por nome, para a lista não virar uma sequência solta de horas.',HOR],
+ident:['Esse horário está livre. Para reservar, me diga seu nome completo e a data de nascimento.','Só agora ele pede os dados, porque só agora precisa deles para reservar.',[['Enviar dados de exemplo','ok']]],
+ok:['Pronto, consulta marcada. Precisa de mais alguma coisa?','Ele só confirma depois que a agenda responde que gravou. Nunca antes.',[['Não, obrigado','fim'],['Falar com uma pessoa','hum']]],
+rem:['Vamos remarcar. Primeiro, me diga seu nome completo e a data de nascimento.','Aqui a ordem se inverte: para achar a consulta que já existe, ele precisa saber quem é o paciente.',[['Enviar dados de exemplo','rem2']]],
+rem2:['Achei sua consulta: quinta, 11h, com a Dra. Marina. Ela tem vaga na sexta, às 8h ou às 15h.','Ele mostra a consulta atual antes de trocar, para ninguém remarcar a errada.',[['Sexta, 8h','ok2'],['Sexta, 15h','ok2']]],
+ok2:['Remarcada. O horário de quinta foi liberado. Precisa de mais alguma coisa?','O horário antigo volta para a agenda e outro paciente pode usar.',[['Não, obrigado','fim'],['Falar com uma pessoa','hum']]],
+hum:['Certo. Vou passar para a equipe com o resumo da nossa conversa.','Quem atende recebe o contexto e o paciente não repete a história.',[]],
+fim:['Combinado. Até logo!','Ele encerra a conversa para liberar a fila da clínica.',[]]};
+let t=0;const M=$('msgs');
+const linha=(x,nota)=>{const d=D.createElement('div');d.className=nota?'ln':'ln pac';const p=D.createElement('p');p.textContent=x;d.append(p);if(nota){const n=D.createElement('p');n.className='nt';n.textContent=nota;d.append(n)}M.append(d);M.scrollTop=1e6};
+const vai=k=>{const [x,m,o]=R[k];linha(x,m);$('ops').replaceChildren(...o.map(([r,n])=>{const b=D.createElement('button');b.type='button';b.textContent=r;b.onclick=()=>{linha(r);$('ops').replaceChildren();M.focus({preventScroll:true});t=setTimeout(vai,600,n)};return b}));M.scrollTop=1e6};
+const zera=()=>{clearTimeout(t);M.replaceChildren();$('ops').replaceChildren();vai('ini')};$('reini').onclick=zera;zera();
+
+// ---- jogo da velha: minimax com poda alfa-beta
+const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]],DES={X:'<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M6 6l88 88M94 6 6 94"/></svg>',O:'<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43"/></svg>'};
+let g,trava,visto,tj=0;const ganha=b=>L.find(l=>b[l[0]]&&b[l[0]]==b[l[1]]&&b[l[0]]==b[l[2]]);
+const mm=(b,ia,a,z,p)=>{visto++;const w=ganha(b);if(w)return b[w[0]]=='O'?10-p:p-10;if(b.every(Boolean))return 0;let v=ia?-99:99;for(let i=0;i<9;i++){if(b[i])continue;b[i]=ia?'O':'X';const s=mm(b,!ia,a,z,p+1);b[i]='';if(ia){v=Math.max(v,s);a=Math.max(a,v)}else{v=Math.min(v,s);z=Math.min(z,v)}if(z<=a)break}return v};
+const casas=[...Array(9)].map((_,i)=>{const b=D.createElement('button');b.type='button';b.onclick=()=>joga(i);$('tab').append(b);return b});
+const pinta=()=>{const w=ganha(g);casas.forEach((b,i)=>{b.innerHTML=g[i]?DES[g[i]]:'<svg viewBox="0 0 100 100" aria-hidden="true"></svg>';b.className=(g[i]=='O'?'ia ':'')+(w?.includes(i)?'v':'');b.setAttribute('aria-disabled',!!(g[i]||trava||w));b.setAttribute('aria-label',`Linha ${(i/3|0)+1}, coluna ${i%3+1}: ${g[i]=='X'?'você':g[i]=='O'?'IA':'vazia'}`)});return w};
+const joga=i=>{if(g[i]||trava||ganha(g))return;g[i]='X';trava=true;pinta();if(g.every(Boolean)){$('placar').textContent='Empate. É o melhor resultado possível.';return}$('placar').textContent='A IA está simulando.';
+ tj=setTimeout(()=>{visto=0;let mel=-99,onde=0;for(let k=0;k<9;k++){if(g[k])continue;g[k]='O';const s=mm(g,false,-99,99,1);g[k]='';if(s>mel){mel=s;onde=k}}g[onde]='O';trava=false;const w=pinta();$('placar').textContent=w?'A IA venceu.':`A IA simulou ${visto.toLocaleString('pt-BR')} ${visto==1?'posição':'posições'}. Sua vez.`},400)};
+const nova=()=>{clearTimeout(tj);g=Array(9).fill('');trava=false;pinta();$('placar').textContent='Você é o X. Comece.'};$('nova').onclick=nova;nova();
+}</script>
+</body></html>
